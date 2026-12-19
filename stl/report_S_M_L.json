@@ -1,0 +1,101 @@
+{
+ "S": {
+  "scale_mm_per_unit": 88.827,
+  "overlap_mm3": 0.0,
+  "figure": {
+   "faces": 633085,
+   "nonmanifold": 0,
+   "volume_cm3": 285.6,
+   "size_mm": [
+    94.1,
+    113.4,
+    133.7
+   ]
+  },
+  "stand": {
+   "faces": 12213,
+   "nonmanifold": 0,
+   "volume_cm3": 212.2,
+   "size_mm": [
+    120.4,
+    120.4,
+    66.7
+   ]
+  }
+ },
+ "M": {
+  "scale_mm_per_unit": 130.279,
+  "overlap_mm3": 0.0,
+  "figure": {
+   "faces": 633085,
+   "nonmanifold": 0,
+   "volume_cm3": 901.0,
+   "size_mm": [
+    137.9,
+    166.3,
+    196.2
+   ]
+  },
+  "stand": {
+   "faces": 12219,
+   "nonmanifold": 0,
+   "volume_cm3": 669.8,
+   "size_mm": [
+    176.7,
+    176.7,
+    97.8
+   ]
+  }
+ },
+ "L": {
+  "scale_mm_per_unit": 177.653,
+  "overlap_mm3": 0.0,
+  "figure": {
+   "faces": 633085,
+   "nonmanifold": 0,
+   "volume_cm3": 2284.7,
+   "size_mm": [
+    188.1,
+    226.8,
+    267.5
+   ]
+  },
+  "stand": {
+   "faces": 12221,
+   "nonmanifold": 0,
+   "volume_cm3": 1698.7,
+   "size_mm": [
+    240.9,
+    240.9,
+    133.4
+   ]
+  }
+ },
+ "L_split": {
+  "cut_height_mm_from_stand_bottom": 142.1,
+  "key_center_xy": [
+   0.2,
+   38.5
+  ],
+  "lower": {
+   "faces": 262667,
+   "nonmanifold": 0,
+   "volume_cm3": 906.8,
+   "size_mm": [
+    148.1,
+    171.9,
+    121.6
+   ]
+  },
+  "upper": {
+   "faces": 371915,
+   "nonmanifold": 0,
+   "volume_cm3": 1378.3,
+   "size_mm": [
+    188.1,
+    207.3,
+    157.9
+   ]
+  }
+ }
+}

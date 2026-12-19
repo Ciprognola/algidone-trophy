@@ -1,0 +1,6 @@
+work/
+*.blend1
+renders/preview*/
+renders/print_mesh_grey.png
+__pycache__/
+stl/report_M.json
